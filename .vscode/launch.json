@@ -1,0 +1,25 @@
+{
+  "configurations": [
+    {
+        "type": "java",
+        "name": "Main",
+        "request": "launch",
+        "mainClass": "Main",
+        "projectName": "TALLER-POO_9bbe47d0"
+    },
+    {
+        "type": "java",
+        "name": "Main",
+        "request": "launch",
+        "mainClass": "GUI.Main",
+        "projectName": "TALLER-POO_9bbe47d0"
+    },
+    {
+        "type": "java",
+        "name": "Ejecutar Main",
+        "request": "launch",
+        "mainClass": "GUI.Main",
+        "projectName": "TALLER-POO"
+    }
+]
+}

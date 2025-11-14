@@ -1,0 +1,17 @@
+dni,nombre,apellido,especialidad,aniosExperiencia,idPais
+M001,Paolo,Martinelli,MOTOR,26,1
+M002,Pierre,Waché,CHASIS,21,5
+M003,James,Allison,CHASIS,29,3
+M004,Andrew,Shovlin,ELECTRONICA,19,3
+M005,Simone,Resta,CHASIS,23,1
+M006,Gianpiero,Lambiase,ELECTRONICA,17,1
+M007,Marcus,Dudley,NEUMATICOS,16,3
+M008,Guillaume,Cattelani,MOTOR,18,5
+M009,Rob,Marshall,CHASIS,25,3
+M010,Loic,Serra,MOTOR,20,5
+M011,Peter,Bonnington,ELECTRONICA,21,3
+M012,Andrea,Stella,CHASIS,24,1
+M013,Enrico,Cardile,CHASIS,22,1
+M014,Dan,Fallows,CHASIS,23,3
+M015,Jonathan,Wheatley,ELECTRONICA,25,3
+

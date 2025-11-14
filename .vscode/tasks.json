@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Compilar proyecto Java (src a bin)",
+			"type": "shell",
+			"command": "javac -d bin -cp src src/Main.java src/Base/*.java src/Logica/*.java src/GUI/*.java src/GUI/helper_classes/*.java",
+			"problemMatcher": [
+				"$javac"
+			],
+			"group": "build"
+		}
+	]
+}
